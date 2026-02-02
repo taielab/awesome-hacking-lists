@@ -190,6 +190,8 @@
 - [bartblaze/Disable-Intel-AMT](https://github.com/bartblaze/Disable-Intel-AMT) - Tool to disable Intel AMT on Windows
 - [NuclearPhoenixx/fake-sandbox](https://github.com/NuclearPhoenixx/fake-sandbox) - 👁‍🗨 This script will simulate fake processes of analysis sandbox/VM software that some malware will try to avoid.
 - [wzulfikar/ngrok-caddy](https://github.com/wzulfikar/ngrok-caddy) - Script to run ngrok with (optional) caddy server
+- [BulkPicTools](https://bulkpictools.com) - A high-performance batch image processing suite. It leverages WebAssembly to provide local, high-speed bulk compression and conversion (WebP/JPG/PNG) directly in the browser.
+
 
 ## BitBake 
 
